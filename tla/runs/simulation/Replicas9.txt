@@ -1,0 +1,18 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running Random Simulation with seed 52 with 1 worker.
+Parsing file LeanChecks.tla
+Parsing file AutoQ.tla
+Parsing file Naturals.tla
+Parsing file Sequences.tla
+Parsing file FiniteSets.tla
+Parsing file TLC.tla
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module AutoQ
+Semantic processing of module LeanChecks
+Starting...
+Computed 1 initial states...
+Progress: 3617227 states checked.
+Progress: 7266506 states checked.
